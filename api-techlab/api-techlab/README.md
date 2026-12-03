@@ -19,11 +19,11 @@ Los datos se almacenan en la base de datos(mysql)
 
 ## Extensiones de Visual Studio Code
 
-Extension Pack for Java
-Spring Boot Tools
-Spring Boot Extension Pack
-REST Client
-Live Server(frontend)
+- Extension Pack for Java
+- Spring Boot Tools
+- Spring Boot Extension Pack
+- REST Client
+- Live Server(frontend)
 
 ## Configuracion de la base de datos 
 Antes de ejecutar el proyecto, debemos crear la base de datos y las tablas en mysql.
@@ -45,14 +45,15 @@ crear la estructura de la base de datos
 
 - El archivo ubicadoen src/main/resources/application.properties -
 
+```properties
 spring.application.name=api-techlab
 spring.datasource.url=jdbc:mysql://localhost:3306/tienda
 spring.datasource.username=root
 spring.datasource.password=
 spring.jpa.hibernate.ddl-auto=validate 
 spring.jpa.show-sql=true                 
-spring.web.error.include-stacktrace=never  
-
+spring.web.error.include-stacktrace=never
+```
 ## Ejecutar Java en src/main/java/com/techlab/api_techlab/ApiTechlabApplication.java 
 Apache y Mysql en XAMPP deben estar activos antes de ejecutar la aplicacion
 La api se puede ver en http://localhost:8080
