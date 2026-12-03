@@ -54,10 +54,10 @@ spring.jpa.hibernate.ddl-auto=validate
 spring.jpa.show-sql=true                 
 spring.web.error.include-stacktrace=never
 ```
-### Ejecutar Java en src/main/java/com/techlab/api_techlab/ApiTechlabApplication.java
----
-apache y Mysql en XAMPP deben estar activos antes de ejecutar la aplicacion
----
+### Ejecutar Java en `src/main/java/com/techlab/api_techlab/ApiTechlabApplication.java`
+
+Apache y Mysql en XAMPP deben estar activos antes de ejecutar la aplicacion.
+
 La api se puede ver en `http://localhost:8080`
 
 ## Estructura del proyecto 
