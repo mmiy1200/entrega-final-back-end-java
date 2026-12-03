@@ -28,10 +28,10 @@ Los datos se almacenan en la base de datos(mysql)
 ## Configuracion de la base de datos 
 Antes de ejecutar el proyecto, debemos crear la base de datos y las tablas en mysql.
 
-Hibernate esta configurado con ddl-auto=validate, por lo que solo verifica que las tablas
+Hibernate esta configurado con **ddl-auto=validate**, por lo que solo verifica que las tablas
 coincidan con las entidades, no crea ni modifica.
 
-En el archivo "database.sql" se encuentra el contenido sql que necesitamos para 
+En el archivo **database.sql** se encuentra el contenido sql que necesitamos para 
 crear la estructura de la base de datos
 
 ## Como iniciar la base de datos con XAMPP
@@ -41,7 +41,7 @@ crear la estructura de la base de datos
  4. Copiar el contenido del archivo 
  5. Ejecutar con CTRL + ENTER 
 
-## Configuracion de "application.properties"
+## Configuracion de `application.properties`
 
 - El archivo esta ubicad oen src/main/resources/application.properties -
 
@@ -55,7 +55,7 @@ spring.jpa.show-sql=true
 spring.web.error.include-stacktrace=never
 ```
 ### Ejecutar Java en `src/main/java/com/techlab/api_techlab/ApiTechlabApplication.java`
-
+---
 Apache y Mysql en XAMPP deben estar activos antes de ejecutar la aplicacion.
 
 La api se puede ver en `http://localhost:8080`
