@@ -1,0 +1,124 @@
+### get productos
+GET http://localhost:8080/productos
+Accept: application/json
+
+### get buscar por nombre 200
+GET http://localhost:8080/productos?nombre=cafe
+Accept: application/json
+
+### get buscar por nombre en MAYUSCULAS 200
+GET http://localhost:8080/productos?nombre=CAFE
+Accept: application/json
+
+### get por id 200
+GET http://localhost:8080/productos/1
+Accept: application/json
+
+### get por categoria 200
+GET http://localhost:8080/productos/categoria/Ropa
+Accept: application/json
+
+### get categoria sin productos ( 200 ok array vacio [] )
+GET http://localhost:8080/productos/categoria/Zapatos
+Accept: application/json
+
+### get valor inventario 200
+GET http://localhost:8080/productos/valor-inventario
+Accept: application/json
+
+### get productos con nombre de su categoria 200
+GET http://localhost:8080/productos/con-categoria
+Accept: application/json
+
+### creamos un producto (201- 409 ya existe)
+POST http://localhost:8080/productos
+Content-Type: application/json
+Accept: application/json
+
+{
+  "nombre": "Remera",
+  "precio": 15000,
+  "stock": 100,
+  "categoria":{
+  "id": 2
+  }
+}
+
+### actualizar producto
+PUT http://localhost:8080/productos/1
+Content-Type: application/json
+Accept: application/json
+
+{
+  "nombre": "Remera estampada",
+  "precio": 18000,
+  "stock": 8,
+  "categoria":{
+    "id": 2
+  }
+}
+
+### eliminar producto (204-409 si esta asociado a pedidos)
+DELETE http://localhost:8080/productos/1
+
+### pedidos crear pedido (201 created)
+POST http://localhost:8080/pedidos
+Content-Type: application/json
+
+{
+  "items": [
+    { "productoId": 1, "cantidad": 2 },
+    { "productoId": 2, "cantidad": 1 }
+  ]
+}
+
+### pedidos lista
+GET http://localhost:8080/pedidos
+
+### pedidos buscar por id
+GET http://localhost:8080/pedidos/1
+
+### pedidos id no existe (404)
+GET http://localhost:8080/pedidos/999
+
+### pedidos stock insuficiente (400)
+POST http://localhost:8080/pedidos
+Content-Type: application/json
+
+{
+  "items": [
+    { "productoId": 1, "cantidad": 1 },
+    { "productoId": 2, "cantidad": 9999 }
+  ]
+}
+
+### pedidos producto no existe (404)
+POST http://localhost:8080/pedidos
+Content-Type: application/json
+
+{
+  "items": [
+    { "productoId": 999, "cantidad": 1 }
+  ]
+}
+
+### pedidos no hay productos (400)
+POST http://localhost:8080/pedidos
+Content-Type: application/json
+
+{
+  "items": []
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
