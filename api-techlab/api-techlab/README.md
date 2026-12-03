@@ -43,7 +43,7 @@ crear la estructura de la base de datos
 
 ## Configuracion de "application.properties"
 
-- El archivo ubicadoen src/main/resources/application.properties -
+- El archivo esta ubicad oen src/main/resources/application.properties -
 
 ```properties
 spring.application.name=api-techlab
@@ -54,19 +54,21 @@ spring.jpa.hibernate.ddl-auto=validate
 spring.jpa.show-sql=true                 
 spring.web.error.include-stacktrace=never
 ```
-## Ejecutar Java en src/main/java/com/techlab/api_techlab/ApiTechlabApplication.java 
-Apache y Mysql en XAMPP deben estar activos antes de ejecutar la aplicacion
+### Ejecutar Java en src/main/java/com/techlab/api_techlab/ApiTechlabApplication.java
 ---
-La api se puede ver en http://localhost:8080
+apache y Mysql en XAMPP deben estar activos antes de ejecutar la aplicacion
+---
+La api se puede ver en `http://localhost:8080`
 
 ## Estructura del proyecto 
-- config: configuracion de la app 
-- controller: endpoints rest 
-- dto: objetos que usamos para recibir y devolver datos
-- exception: manejo de excepciones y errores
-- model: entidades producto y categoria
-- repository: acceso a los datos de productos y categoria
-- service: logica de negocio
-- util: validaciones de nombre, precio y stock 
-- ApiTechlabApplication.java: la clase principal, ejecutamos java
-- resources/application.properties: configuracion de la conexion a la base de datos
+- ### src/main/java/com/techlab/api_techlab/:
+- **config**: configuracion de la app 
+- **controller**: endpoints rest 
+- **dto**: objetos que usamos para recibir y devolver datos
+- **exception**: manejo de excepciones y errores
+- **model**: entidades producto y categoria
+- **repository**: acceso a los datos de productos y categoria
+- **service**: logica de negocio
+- **util**: validaciones de nombre, precio y stock 
+- **ApiTechlabApplication.java**: la clase principal, ejecutamos java
+- **resources/application.properties**: configuracion de la conexion a la base de datos
