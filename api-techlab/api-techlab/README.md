@@ -1,4 +1,4 @@
-## Entrega final - API techlab -
+# Entrega final - API techlab -
 
 Desarrollamos una "API Rest" para gestionar productos de una tienda utilizando "spring boot".
 La api administra productos, categorias y pedidos por medio de operaciones http
@@ -35,11 +35,11 @@ En el archivo "database.sql" se encuentra el contenido sql que necesitamos para
 crear la estructura de la base de datos
 
 ## Como iniciar la base de datos con XAMPP
- 1) En xaamp iniciar Apache y MySQL
- 2) Ingresar a phpMyAdmin
- 3) Selecciona la pestaña SQL
- 4) Copiar el contenido del archivo 
- 5) Ejecutar con CTRL + ENTER 
+ 1. En xaamp iniciar Apache y MySQL
+ 2. Ingresar a phpMyAdmin
+ 3. Selecciona la pestaña SQL
+ 4. Copiar el contenido del archivo 
+ 5. Ejecutar con CTRL + ENTER 
 
 ## Configuracion de "application.properties"
 
@@ -56,6 +56,7 @@ spring.web.error.include-stacktrace=never
 ```
 ## Ejecutar Java en src/main/java/com/techlab/api_techlab/ApiTechlabApplication.java 
 Apache y Mysql en XAMPP deben estar activos antes de ejecutar la aplicacion
+---
 La api se puede ver en http://localhost:8080
 
 ## Estructura del proyecto 
